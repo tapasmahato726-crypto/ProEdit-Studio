@@ -1,0 +1,6 @@
+{
+  "name": "ProEdit Studio",
+  "description": "A professional video editor Android app with multi-track editing, trimming, filters, audio, text, and export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
